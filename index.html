@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ShivDhara · Book a bath at Shiv Kund (prototype)</title>
+<meta name="description" content="Clickable prototype of ShivDhara, bath-slot booking for the Shiv Kund hot spring temple in Sohna. English and Hindi. AI output is simulated.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="appbar">
+    <div class="appbar-in">
+      <a class="brand" href="#/home" aria-label="ShivDhara home">
+        <span class="logo" aria-hidden="true">ॐ</span>
+        <span><b>ShivDhara</b><small data-i18n="place">Shiv Kund, Sohna</small></span>
+      </a>
+      <nav class="topnav" aria-label="Main">
+        <a href="#/home" data-tab="home" data-i18n="navHome">Home</a>
+        <a href="#/plan" data-tab="plan" data-i18n="navPlan">Plan</a>
+        <a href="#/book" data-tab="book" data-i18n="navBook">Book</a>
+        <a href="#/updates" data-tab="updates" data-i18n="navUpdates">Updates</a>
+        <a href="#/more" data-tab="more" data-i18n="navMore">More</a>
+      </nav>
+      <div class="langseg" role="group" aria-label="Language">
+        <button type="button" data-lang="en" lang="en">EN</button>
+        <button type="button" data-lang="hi" lang="hi">हि</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <nav class="tabbar" aria-label="Main">
+    <a href="#/home" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span data-i18n="navHome">Home</span></a>
+    <a href="#/plan" data-tab="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg><span data-i18n="navPlan">Plan</span></a>
+    <a href="#/book" data-tab="book"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M9 15l2 2 4-4"/></svg><span data-i18n="navBook">Book</span></a>
+    <a href="#/updates" data-tab="updates"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg><span data-i18n="navUpdates">Updates</span></a>
+    <a href="#/more" data-tab="more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span data-i18n="navMore">More</span></a>
+  </nav>
+
+  <div class="scrim" id="scrim" hidden></div>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
